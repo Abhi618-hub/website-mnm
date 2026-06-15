@@ -1,177 +1,536 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Golden Triangle Tour</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Private Golden Triangle Tour India - ARGO Tour</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Golden Triangle Tour</title>
-<link rel="stylesheet" href="style.css">
-
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-</head>
-
-<body>
-
+<!-- ==================== HERO SECTION ==================== -->
 <section class="hero">
-
     <div class="overlay"></div>
-
     <div class="container">
-
         <!-- LEFT CONTENT -->
         <div class="hero-content">
-
-            <img src="logo.png" class="logo" alt="logo">
-
+            <img src="logo.png" class="logo" alt="ARGO Tour Logo">
             <h3>PRIVATE</h3>
-
-            <h1>
-                GOLDEN TRIANGLE<br>
-                TOUR INDIA
-            </h1>
-
+            <h1>GOLDEN TRIANGLE<br>TOUR INDIA</h1>
             <h4>DELHI • AGRA • JAIPUR</h4>
-
-            <p>
-                Experience India's most iconic destinations with
-                private, customized tours for international travelers.
-            </p>
+            <p>Experience India's most iconic destinations with private, customized tours for international travelers.</p>
 
             <div class="features">
-
                 <div class="feature">
                     <i class="fa-solid fa-map-location-dot"></i>
                     <span>Private Tours</span>
                 </div>
-
                 <div class="feature">
                     <i class="fa-solid fa-user-tie"></i>
                     <span>English Guides</span>
                 </div>
-
                 <div class="feature">
                     <i class="fa-solid fa-hotel"></i>
                     <span>Hotels</span>
                 </div>
-
                 <div class="feature">
                     <i class="fa-solid fa-calendar-days"></i>
                     <span>Flexible Dates</span>
                 </div>
-
                 <div class="feature">
                     <i class="fa-solid fa-headset"></i>
                     <span>24/7 Support</span>
                 </div>
-
             </div>
 
             <div class="cta-row">
-
                 <div class="price-box">
                     <small>STARTING FROM</small>
                     <h2>USD 299</h2>
                     <span>PER PERSON</span>
                 </div>
-
-                <a href="#" class="btn orange">
-                    GET CUSTOM ITINERARY
-                </a>
-
-                <a href="#" class="btn green">
-                    <i class="fa-brands fa-whatsapp"></i>
-                    WHATSAPP US
-                </a>
-
+                <a href="#" class="btn orange">GET CUSTOM ITINERARY</a>
+                <a href="#" class="btn green"><i class="fa-brands fa-whatsapp"></i> WHATSAPP US</a>
             </div>
-
         </div>
 
         <!-- RIGHT FORM -->
-
         <div class="form-box">
-
-            <h2>
-                <span>PLAN YOUR</span>
-                INDIA HOLIDAY
-            </h2>
-
-            <form>
-
-                <input type="text" placeholder="Full Name">
-
-                <input type="email" placeholder="Email Address">
-
-                <select>
-                    <option>Country</option>
+            <h2><span>PLAN YOUR</span>INDIA HOLIDAY</h2>
+            <form id="heroForm">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <select required>
+                    <option value="">Country</option>
+                    <option>United States</option>
+                    <option>United Kingdom</option>
+                    <option>Canada</option>
+                    <option>Australia</option>
                 </select>
-
-                <input type="text" placeholder="Travel Dates">
-
-                <select>
-                    <option>Number of Travelers</option>
+                <input type="text" placeholder="Travel Dates" required>
+                <select required>
+                    <option value="">Number of Travelers</option>
+                    <option>1-2 Travelers</option>
+                    <option>3-4 Travelers</option>
+                    <option>5-6 Travelers</option>
+                    <option>7+ Travelers</option>
                 </select>
-
-                <input type="text" placeholder="WhatsApp Number">
-
-                <textarea placeholder="Special Requirements"></textarea>
-
-                <button>
-                    GET FREE QUOTE
-                </button>
-
+                <input type="tel" placeholder="WhatsApp Number" required>
+                <textarea placeholder="Special Requirements (Optional)"></textarea>
+                <button type="submit" class="btn-submit">GET FREE QUOTE</button>
             </form>
-
+            <p class="privacy-note">Your information is safe with us. We don't share your data.</p>
         </div>
-
     </div>
-
 </section>
 
-
-<!-- RATINGS BAR -->
-
+<!-- ==================== RATINGS BAR ==================== -->
 <section class="rating-bar">
-
     <div class="rating-item">
-        <strong>Google</strong>
-        ⭐⭐⭐⭐⭐
+        <img src="image/google-logo.svg" alt="Google" class="rating-logo">
+        <div class="stars">★★★★★</div>
         <span>5.0 Rating</span>
     </div>
-
     <div class="rating-item">
-        <strong>Tripadvisor</strong>
-        ⭐⭐⭐⭐⭐
+        <img src="image/tripadvisor-logo.svg" alt="TripAdvisor" class="rating-logo">
+        <div class="stars">★★★★★</div>
         <span>5.0 Rating</span>
     </div>
-
     <div class="rating-item">
-        <strong>Trustpilot</strong>
-        ⭐⭐⭐⭐⭐
+        <img src="image/trustpilot-logo.svg" alt="Trustpilot" class="rating-logo">
+        <div class="stars">★★★★★</div>
         <span>5.0 Rating</span>
     </div>
-
     <div class="rating-item">
-        <strong>10,000+</strong>
+        <div class="travelers-badge">
+            <i class="fa-solid fa-users"></i>
+            <strong>10,000+</strong>
+        </div>
         <span>Happy Travelers</span>
     </div>
-
 </section>
 
+<!-- ==================== EXPLORE INDIA'S GOLDEN TRIANGLE ==================== -->
+<section class="explore-section">
+    <div class="section-header">
+        <h2>EXPLORE INDIA'S GOLDEN TRIANGLE</h2>
+        <div class="divider"></div>
+    </div>
 
+    <div class="explore-container">
+        <!-- DELHI CARD -->
+        <div class="explore-card">
+            <div class="card-image">
+                <img src="image/delhi-india-gate.jpg" alt="Delhi - India Gate">
+                <div class="card-icon">🏛️</div>
+            </div>
+            <div class="card-content">
+                <h3>DELHI</h3>
+                <ul>
+                    <li>India Gate</li>
+                    <li>Qutub Minar</li>
+                    <li>Humayun's Tomb</li>
+                    <li>Old Delhi Rickshaw Ride</li>
+                </ul>
+            </div>
+        </div>
 
+        <!-- AGRA CARD -->
+        <div class="explore-card">
+            <div class="card-image">
+                <img src="image/agra-taj-mahal.jpg" alt="Agra - Taj Mahal">
+                <div class="card-icon">💎</div>
+            </div>
+            <div class="card-content">
+                <h3>AGRA</h3>
+                <ul>
+                    <li>Taj Mahal Sunrise Visit</li>
+                    <li>Agra Fort</li>
+                    <li>Local Marble Craft Experience</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- JAIPUR CARD -->
+        <div class="explore-card">
+            <div class="card-image">
+                <img src="image/jaipur-amber-fort.jpg" alt="Jaipur - Amber Fort">
+                <div class="card-icon">👑</div>
+            </div>
+            <div class="card-content">
+                <h3>JAIPUR</h3>
+                <ul>
+                    <li>Amber Fort</li>
+                    <li>City Palace</li>
+                    <li>Hawa Mahal</li>
+                    <li>Jantar Mantar</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== 6 DAYS ITINERARY ==================== -->
+<section class="itinerary-section">
+    <div class="section-header">
+        <h2>6 DAYS GOLDEN TRIANGLE ITINERARY</h2>
+        <div class="divider"></div>
+    </div>
+
+    <div class="itinerary-container">
+        <!-- DAY 1 -->
+        <div class="itinerary-day">
+            <div class="day-circle">
+                <i class="fa-solid fa-plane"></i>
+                <p>DAY 1</p>
+            </div>
+            <h4>ARRIVE DELHI</h4>
+            <p>Arrive at Indira Gandhi International Airport. Transfer to hotel and overnight stay in Delhi.</p>
+            <img src="image/itinerary-day1.jpg" alt="Day 1">
+        </div>
+
+        <!-- DAY 2 -->
+        <div class="itinerary-day">
+            <div class="day-circle">
+                <i class="fa-solid fa-camera"></i>
+                <p>DAY 2</p>
+            </div>
+            <h4>DELHI SIGHTSEEING</h4>
+            <p>Explore Old and New Delhi including India Gate, Qutub Minar, Jama Masjid and Chandni Chowk.</p>
+            <img src="image/itinerary-day2.jpg" alt="Day 2">
+        </div>
+
+        <!-- DAY 3 -->
+        <div class="itinerary-day">
+            <div class="day-circle">
+                <i class="fa-solid fa-car"></i>
+                <p>DAY 3</p>
+            </div>
+            <h4>DELHI TO AGRA</h4>
+            <p>Drive to Agra. Visit Taj Mahal and enjoy sunset views of this iconic monument.</p>
+            <img src="image/itinerary-day3.jpg" alt="Day 3">
+        </div>
+
+        <!-- DAY 4 -->
+        <div class="itinerary-day">
+            <div class="day-circle">
+                <i class="fa-solid fa-sun"></i>
+                <p>DAY 4</p>
+            </div>
+            <h4>AGRA TO JAIPUR</h4>
+            <p>Visit Taj Mahal at sunrise. Continue to Jaipur via Fatehpur Sikri.</p>
+            <img src="image/itinerary-day4.jpg" alt="Day 4">
+        </div>
+
+        <!-- DAY 5 -->
+        <div class="itinerary-day">
+            <div class="day-circle">
+                <i class="fa-solid fa-landmark"></i>
+                <p>DAY 5</p>
+            </div>
+            <h4>JAIPUR SIGHTSEEING</h4>
+            <p>Visit Amber Fort, City Palace, Jantar Mantar and explore the Pink City.</p>
+            <img src="image/itinerary-day5.jpg" alt="Day 5">
+        </div>
+
+        <!-- DAY 6 -->
+        <div class="itinerary-day">
+            <div class="day-circle">
+                <i class="fa-solid fa-arrow-right"></i>
+                <p>DAY 6</p>
+            </div>
+            <h4>JAIPUR TO DELHI</h4>
+            <p>Drive to Delhi airport for onward journey.</p>
+            <img src="image/itinerary-day6.jpg" alt="Day 6">
+        </div>
+    </div>
+</section>
+
+<!-- ==================== WHAT'S INCLUDED ==================== -->
+<section class="included-section">
+    <div class="included-container">
+        <!-- LEFT CONTENT -->
+        <div class="included-content">
+            <h2>WHAT'S INCLUDED</h2>
+            <div class="checklist">
+                <div class="check-item">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span>Accommodation</span>
+                </div>
+                <div class="check-item">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span>Daily Breakfast</span>
+                </div>
+                <div class="check-item">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span>Private AC Vehicle</span>
+                </div>
+                <div class="check-item">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span>Airport Transfers</span>
+                </div>
+                <div class="check-item">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span>Professional Driver</span>
+                </div>
+                <div class="check-item">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span>Local Assistance</span>
+                </div>
+                <div class="check-item">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span>Sightseeing as per Itinerary</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- RIGHT IMAGE -->
+        <div class="included-image">
+            <img src="image/included-car.jpg" alt="Professional Driver and Vehicle">
+        </div>
+    </div>
+</section>
+
+<!-- ==================== POPULAR TOUR EXTENSIONS ==================== -->
+<section class="extensions-section">
+    <div class="section-header">
+        <h2>POPULAR TOUR EXTENSIONS</h2>
+        <div class="divider"></div>
+    </div>
+
+    <div class="extensions-container">
+        <div class="extension-item">
+            <i class="fa-solid fa-plus"></i>
+            <span>Golden Triangle + Ranthambore (Tiger Safari)</span>
+        </div>
+        <div class="extension-item">
+            <i class="fa-solid fa-plus"></i>
+            <span>Golden Triangle + Varanasi</span>
+        </div>
+        <div class="extension-item">
+            <i class="fa-solid fa-plus"></i>
+            <span>Golden Triangle + Rajasthan</span>
+        </div>
+        <div class="extension-item">
+            <i class="fa-solid fa-plus"></i>
+            <span>Golden Triangle + Goa</span>
+        </div>
+        <div class="extension-item">
+            <i class="fa-solid fa-plus"></i>
+            <span>Golden Triangle + Kerala</span>
+        </div>
+        <div class="extension-item">
+            <i class="fa-solid fa-plus"></i>
+            <span>Golden Triangle + Khajuraho</span>
+        </div>
+    </div>
+
+    <div class="extension-image">
+        <img src="image/tiger-safari.jpg" alt="Tiger Safari - Popular Extension">
+    </div>
+</section>
+
+<!-- ==================== TESTIMONIALS ==================== -->
+<section class="testimonials-section">
+    <div class="section-header">
+        <h2>WHAT OUR GUESTS SAY</h2>
+        <div class="divider"></div>
+    </div>
+
+    <div class="testimonials-container">
+        <!-- TESTIMONIAL 1 -->
+        <div class="testimonial-card">
+            <div class="stars-testimonial">★★★★★</div>
+            <p class="testimonial-text">
+                "The private tour was truly excellent. The driver was punctual and the guides were very knowledgeable. We had an unforgettable experience. Highly recommend!"
+            </p>
+            <div class="testimonial-author">
+                <img src="image/testimonial-1.jpg" alt="Sarah, Australia">
+                <div>
+                    <strong>Sarah</strong>
+                    <span>Australia</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- TESTIMONIAL 2 -->
+        <div class="testimonial-card">
+            <div class="stars-testimonial">★★★★★</div>
+            <p class="testimonial-text">
+                "The entire Golden Triangle tour was perfectly planned. The Taj Mahal sunrise experience was magical. The guides were exceptional!"
+            </p>
+            <div class="testimonial-author">
+                <img src="image/testimonial-2.jpg" alt="David, United Kingdom">
+                <div>
+                    <strong>David</strong>
+                    <span>United Kingdom</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- TESTIMONIAL 3 -->
+        <div class="testimonial-card">
+            <div class="stars-testimonial">★★★★★</div>
+            <p class="testimonial-text">
+                "Best India tour package! Everything was organized perfectly from hotel bookings to guide services. Highly recommend ARGO Tour India!"
+            </p>
+            <div class="testimonial-author">
+                <img src="image/testimonial-3.jpg" alt="Michael, USA">
+                <div>
+                    <strong>Michael</strong>
+                    <span>USA</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== FAQ SECTION ==================== -->
+<section class="faq-section">
+    <div class="section-header">
+        <h2>FREQUENTLY ASKED QUESTIONS</h2>
+        <div class="divider"></div>
+    </div>
+
+    <div class="faq-container">
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>Is this a private tour?</span>
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+                <p>Yes, all our tours are private and customized for individual travelers and small groups. You won't be mixed with other tourists, ensuring a personalized experience.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>Can hotels be upgraded?</span>
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+                <p>Absolutely! We offer hotels at various price points. You can upgrade to 4-star or 5-star properties based on your preference and budget.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>Can I customize the itinerary?</span>
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+                <p>Yes, we specialize in customized itineraries. You can modify the existing itinerary, add or remove destinations, and adjust the duration according to your preferences.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>Is airport pickup included?</span>
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+                <p>Yes, airport pickup and drop-off are included in all our tour packages. Our driver will meet you at the airport with a name board.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== READY TO EXPLORE ==================== -->
+<section class="cta-final-section">
+    <div class="cta-content">
+        <h2>READY TO EXPLORE INDIA?</h2>
+        <p>Let our expert guides create a personalized itinerary just for you.</p>
+
+        <form id="finalForm" class="final-form">
+            <div class="form-row">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+            </div>
+            <div class="form-row">
+                <select required>
+                    <option value="">Country</option>
+                    <option>United States</option>
+                    <option>United Kingdom</option>
+                    <option>Canada</option>
+                    <option>Australia</option>
+                </select>
+                <input type="tel" placeholder="WhatsApp Number" required>
+            </div>
+            <div class="form-row">
+                <select required>
+                    <option value="">Number of Travelers</option>
+                    <option>1-2 Travelers</option>
+                    <option>3-4 Travelers</option>
+                    <option>5-6 Travelers</option>
+                    <option>7+ Travelers</option>
+                </select>
+                <input type="text" placeholder="Your Message (Optional)">
+            </div>
+            <button type="submit" class="btn-submit">REQUEST CUSTOM ITINERARY</button>
+        </form>
+
+        <p class="privacy-text">We respect your privacy. Your details are safe with us.</p>
+    </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer class="footer">
+    <div class="footer-container">
+        <!-- FOOTER COLUMN 1 -->
+        <div class="footer-column">
+            <h4>COMPANY</h4>
+            <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#our-team">Our Team</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#blog">Blog</a></li>
+            </ul>
+        </div>
+
+        <!-- FOOTER COLUMN 2 -->
+        <div class="footer-column">
+            <h4>SUPPORT</h4>
+            <ul>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+                <li><a href="#booking">Booking Terms</a></li>
+                <li><a href="#policies">Cancellation Policies</a></li>
+            </ul>
+        </div>
+
+        <!-- FOOTER COLUMN 3 -->
+        <div class="footer-column">
+            <h4>LEGAL</h4>
+            <ul>
+                <li><a href="#privacy">Privacy Policy</a></li>
+                <li><a href="#terms">Terms of Service</a></li>
+                <li><a href="#disclaimer">Disclaimer</a></li>
+            </ul>
+        </div>
+
+        <!-- FOOTER COLUMN 4 - SOCIAL -->
+        <div class="footer-column">
+            <h4>FOLLOW US</h4>
+            <div class="social-links">
+                <a href="#facebook"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#twitter"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#youtube"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+            <div class="contact-info">
+                <p><strong>Phone:</strong> +91 XXXX XXXX XX</p>
+                <p><strong>Email:</strong> info@argotour.com</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER BOTTOM -->
+    <div class="footer-bottom">
+        <p>&copy; 2024 ARGO Tour India. All rights reserved. | Crafted with <i class="fa-solid fa-heart"></i> for travelers</p>
+    </div>
+</footer>
 
 <script src="script.js"></script>
-
 </body>
 </html>
